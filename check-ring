@@ -1,0 +1,36 @@
+#!/bin/bash
+set -euo pipefail
+if [[ $# -gt 1 || (${1:-} != "" && $1 != --scan && $1 != --status) ]]; then
+    echo "Usage: ./check-ring [--scan|--status]" >&2
+    exit 2
+fi
+cd "$(dirname "$0")"
+base="$HOME/Library/Caches/local.ouracheck.mac"
+app="$base/Oura Check.app"
+bin="$app/Contents/MacOS/OuraCheck"
+mkdir -p "$base"
+scratch=$(mktemp -d "$base/check.XXXXXX")
+cleanup_check() {
+    if [[ -n "${reader:-}" ]]; then
+        kill "$reader" 2>/dev/null || true
+        wait "$reader" 2>/dev/null || true
+    fi
+    rm -rf "$scratch"
+}
+trap cleanup_check EXIT
+if [[ ! -x "$bin" || MacCheck/main.swift -nt "$bin" || Shared/RingWire.swift -nt "$bin" || MacCheck/Info.plist -nt "$app/Contents/Info.plist" ]] || ! codesign --verify "$app" 2>/dev/null; then
+    cp MacCheck/main.swift Shared/RingWire.swift "$scratch"
+    xcrun swiftc "$scratch/main.swift" "$scratch/RingWire.swift" -o "$scratch/OuraCheck"
+    mkdir -p "$app/Contents/MacOS"
+    cp MacCheck/Info.plist "$app/Contents/Info.plist"
+    mv "$scratch/OuraCheck" "$bin"
+    codesign --force --sign - "$app"
+fi
+touch "$scratch/log"
+open -W -n -g --stdout "$scratch/log" "$app" --args "$@" &
+job=$!
+tail -n +1 -f "$scratch/log" &
+reader=$!
+wait "$job"
+sleep 1
+grep -q '^OK ' "$scratch/log"

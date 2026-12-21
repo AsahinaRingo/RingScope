@@ -1,0 +1,523 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		005BE9F8C2C84C485D1FA4FB /* Activity.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF0074611DB7F694B333396D /* Activity.swift */; };
+		07A7CE817CAF197376194712 /* AccessoryAccess.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7027E7D329EDD3DFB1C10BEB /* AccessoryAccess.swift */; };
+		12AC9A4F972C3A72FF833C58 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 0C79E3594E518417053AA434 /* Assets.xcassets */; };
+		1B7C380CBC309C26F1EFAB06 /* RingHistory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C8E164294FCC8D77BA23BA3 /* RingHistory.swift */; };
+		1CFCF672A5052B348FC2F5F5 /* RingScopeLayoutTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 796F593AA7FD2E2A494C2F20 /* RingScopeLayoutTests.swift */; };
+		1FA5974BE06B431064D8EC31 /* BatteryThreshold.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1AE086224E676EA1F16BFD82 /* BatteryThreshold.swift */; };
+		22A5FD0F355678896E993E6F /* ResetReceipt.swift in Sources */ = {isa = PBXBuildFile; fileRef = A70ADF22D6FCFFAFE4ED18E0 /* ResetReceipt.swift */; };
+		3605CC63D638536F9F694E3C /* StepEstimate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B43B1ECA7FFC8ED688C8CF4 /* StepEstimate.swift */; };
+		44106C3C6CC70660B88890DB /* BackgroundSync.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FACC38068145E58DD5BFFEF /* BackgroundSync.swift */; };
+		460E12239EEDF922A8A3A531 /* RingSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB4FE3ED51ABD1A612C299C6 /* RingSession.swift */; };
+		6A9B59C4427B1066224A0C73 /* OpticalTrace.swift in Sources */ = {isa = PBXBuildFile; fileRef = 087864DF4C755F25FC1D11DC /* OpticalTrace.swift */; };
+		8943086D48B197EB6F97A6A5 /* MetricView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A1FABF3A95E5FD8FA1E1BB4 /* MetricView.swift */; };
+		8D69877FA4C0B9334F45A832 /* HistoryInbox.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BB5CB4065EF6BD160FFD68A /* HistoryInbox.swift */; };
+		8DD3A09A06642046DE44F786 /* RingMetrics.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F3390732D5B61219F3BE2AE /* RingMetrics.swift */; };
+		8EFCBBE2593B9B33676E0F38 /* RingLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6C89F48CFC7C5BBA9C9261A /* RingLink.swift */; };
+		8FAAAEB44EE31F99C57FDE42 /* RingWire.swift in Sources */ = {isa = PBXBuildFile; fileRef = C26CE07BA1ABD97837D6284E /* RingWire.swift */; };
+		9F85F0F24A61973E28684C76 /* Trends.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37141D99F7B354BBCEC020D4 /* Trends.swift */; };
+		AB19BD0D4F1208F70991C642 /* OpticalWaveform.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09B57A1842CC79A4FC5AD3D8 /* OpticalWaveform.swift */; };
+		C72961A94D8EA5E2B113474E /* TrendChart.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B1455F483ED77C9C8A4E7E5 /* TrendChart.swift */; };
+		CC0E7E66BFF1DD468F94F966 /* RingScopeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89052F920FC1008C9C2C7318 /* RingScopeApp.swift */; };
+		D2E3D2FFE0494AA965C97E17 /* RingArchive.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30D42FA6F3FED2370D53423A /* RingArchive.swift */; };
+		E4242F7A65F04D486B7F7B50 /* RingKey.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7FE1E0E17FE7EF9894A48028 /* RingKey.swift */; };
+		E8EE4F25B3C5A62CAC05BBDF /* LivePulse.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F0309F3571643A3227A86EF /* LivePulse.swift */; };
+		E9C37E6CF582D5401A63A66B /* BatteryAlerts.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2DA1596C60F626A5756431A4 /* BatteryAlerts.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		CAD2ACC2573EE1E7DDADDD9B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 45AB96410F6911B690232519 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AAA61E37961E9C5083E995E6;
+			remoteInfo = RingScope;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		087864DF4C755F25FC1D11DC /* OpticalTrace.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpticalTrace.swift; sourceTree = "<group>"; };
+		09B57A1842CC79A4FC5AD3D8 /* OpticalWaveform.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpticalWaveform.swift; sourceTree = "<group>"; };
+		0C79E3594E518417053AA434 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		0C8E164294FCC8D77BA23BA3 /* RingHistory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RingHistory.swift; sourceTree = "<group>"; };
+		1AE086224E676EA1F16BFD82 /* BatteryThreshold.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BatteryThreshold.swift; sourceTree = "<group>"; };
+		2DA1596C60F626A5756431A4 /* BatteryAlerts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BatteryAlerts.swift; sourceTree = "<group>"; };
+		30D42FA6F3FED2370D53423A /* RingArchive.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RingArchive.swift; sourceTree = "<group>"; };
+		37141D99F7B354BBCEC020D4 /* Trends.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Trends.swift; sourceTree = "<group>"; };
+		3F0309F3571643A3227A86EF /* LivePulse.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LivePulse.swift; sourceTree = "<group>"; };
+		3FACC38068145E58DD5BFFEF /* BackgroundSync.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BackgroundSync.swift; sourceTree = "<group>"; };
+		4A1FABF3A95E5FD8FA1E1BB4 /* MetricView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MetricView.swift; sourceTree = "<group>"; };
+		4D7FEEEF8842877B49D7F0A6 /* RingScopeUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = RingScopeUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		5F3390732D5B61219F3BE2AE /* RingMetrics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RingMetrics.swift; sourceTree = "<group>"; };
+		631422C44C3FF264DD643607 /* RingScope.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = RingScope.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		6BB5CB4065EF6BD160FFD68A /* HistoryInbox.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryInbox.swift; sourceTree = "<group>"; };
+		7027E7D329EDD3DFB1C10BEB /* AccessoryAccess.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccessoryAccess.swift; sourceTree = "<group>"; };
+		796F593AA7FD2E2A494C2F20 /* RingScopeLayoutTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RingScopeLayoutTests.swift; sourceTree = "<group>"; };
+		7FE1E0E17FE7EF9894A48028 /* RingKey.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RingKey.swift; sourceTree = "<group>"; };
+		89052F920FC1008C9C2C7318 /* RingScopeApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RingScopeApp.swift; sourceTree = "<group>"; };
+		8B1455F483ED77C9C8A4E7E5 /* TrendChart.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrendChart.swift; sourceTree = "<group>"; };
+		8B43B1ECA7FFC8ED688C8CF4 /* StepEstimate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StepEstimate.swift; sourceTree = "<group>"; };
+		A70ADF22D6FCFFAFE4ED18E0 /* ResetReceipt.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResetReceipt.swift; sourceTree = "<group>"; };
+		BB4FE3ED51ABD1A612C299C6 /* RingSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RingSession.swift; sourceTree = "<group>"; };
+		BF0074611DB7F694B333396D /* Activity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Activity.swift; sourceTree = "<group>"; };
+		C26CE07BA1ABD97837D6284E /* RingWire.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RingWire.swift; sourceTree = "<group>"; };
+		D1D83C704F2C82677451D2D1 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		D6C89F48CFC7C5BBA9C9261A /* RingLink.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RingLink.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		4E8727F4E913E624CD4ED3EE /* RingScope */ = {
+			isa = PBXGroup;
+			children = (
+				7027E7D329EDD3DFB1C10BEB /* AccessoryAccess.swift */,
+				0C79E3594E518417053AA434 /* Assets.xcassets */,
+				3FACC38068145E58DD5BFFEF /* BackgroundSync.swift */,
+				2DA1596C60F626A5756431A4 /* BatteryAlerts.swift */,
+				D1D83C704F2C82677451D2D1 /* Info.plist */,
+				4A1FABF3A95E5FD8FA1E1BB4 /* MetricView.swift */,
+				09B57A1842CC79A4FC5AD3D8 /* OpticalWaveform.swift */,
+				7FE1E0E17FE7EF9894A48028 /* RingKey.swift */,
+				D6C89F48CFC7C5BBA9C9261A /* RingLink.swift */,
+				89052F920FC1008C9C2C7318 /* RingScopeApp.swift */,
+				8B1455F483ED77C9C8A4E7E5 /* TrendChart.swift */,
+			);
+			path = RingScope;
+			sourceTree = "<group>";
+		};
+		743663124F0B4BD68151F7E6 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				631422C44C3FF264DD643607 /* RingScope.app */,
+				4D7FEEEF8842877B49D7F0A6 /* RingScopeUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		7CEC027E042BEF3E7F37890A /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				BF0074611DB7F694B333396D /* Activity.swift */,
+				1AE086224E676EA1F16BFD82 /* BatteryThreshold.swift */,
+				6BB5CB4065EF6BD160FFD68A /* HistoryInbox.swift */,
+				3F0309F3571643A3227A86EF /* LivePulse.swift */,
+				087864DF4C755F25FC1D11DC /* OpticalTrace.swift */,
+				A70ADF22D6FCFFAFE4ED18E0 /* ResetReceipt.swift */,
+				30D42FA6F3FED2370D53423A /* RingArchive.swift */,
+				0C8E164294FCC8D77BA23BA3 /* RingHistory.swift */,
+				5F3390732D5B61219F3BE2AE /* RingMetrics.swift */,
+				BB4FE3ED51ABD1A612C299C6 /* RingSession.swift */,
+				C26CE07BA1ABD97837D6284E /* RingWire.swift */,
+				8B43B1ECA7FFC8ED688C8CF4 /* StepEstimate.swift */,
+				37141D99F7B354BBCEC020D4 /* Trends.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		84BD2304B6B060BD08249308 = {
+			isa = PBXGroup;
+			children = (
+				4E8727F4E913E624CD4ED3EE /* RingScope */,
+				7CEC027E042BEF3E7F37890A /* Shared */,
+				A2E59915913991F2DB01E0B3 /* UITests */,
+				743663124F0B4BD68151F7E6 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A2E59915913991F2DB01E0B3 /* UITests */ = {
+			isa = PBXGroup;
+			children = (
+				796F593AA7FD2E2A494C2F20 /* RingScopeLayoutTests.swift */,
+			);
+			path = UITests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		4EEAD49F08A0D40EB32A5057 /* RingScopeUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2E8933036F0CB350B2E08E48 /* Build configuration list for PBXNativeTarget "RingScopeUITests" */;
+			buildPhases = (
+				D5BE348DF9942CDF7A7E45EB /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F5376961CBC1F64D16CA090B /* PBXTargetDependency */,
+			);
+			name = RingScopeUITests;
+			packageProductDependencies = (
+			);
+			productName = RingScopeUITests;
+			productReference = 4D7FEEEF8842877B49D7F0A6 /* RingScopeUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		AAA61E37961E9C5083E995E6 /* RingScope */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7D6ED6D75FFA7399FAD1F504 /* Build configuration list for PBXNativeTarget "RingScope" */;
+			buildPhases = (
+				93483785196533A0E80AC524 /* Sources */,
+				FD03D1E0AFB35765113F1497 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = RingScope;
+			packageProductDependencies = (
+			);
+			productName = RingScope;
+			productReference = 631422C44C3FF264DD643607 /* RingScope.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		45AB96410F6911B690232519 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					4EEAD49F08A0D40EB32A5057 = {
+						DevelopmentTeam = U94N5KWZ44;
+						ProvisioningStyle = Automatic;
+						TestTargetID = AAA61E37961E9C5083E995E6;
+					};
+					AAA61E37961E9C5083E995E6 = {
+						DevelopmentTeam = U94N5KWZ44;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = D7DEC6F15F8DDF98C01EAD08 /* Build configuration list for PBXProject "RingScope" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 84BD2304B6B060BD08249308;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 743663124F0B4BD68151F7E6 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AAA61E37961E9C5083E995E6 /* RingScope */,
+				4EEAD49F08A0D40EB32A5057 /* RingScopeUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		FD03D1E0AFB35765113F1497 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				12AC9A4F972C3A72FF833C58 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		93483785196533A0E80AC524 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				07A7CE817CAF197376194712 /* AccessoryAccess.swift in Sources */,
+				005BE9F8C2C84C485D1FA4FB /* Activity.swift in Sources */,
+				44106C3C6CC70660B88890DB /* BackgroundSync.swift in Sources */,
+				E9C37E6CF582D5401A63A66B /* BatteryAlerts.swift in Sources */,
+				1FA5974BE06B431064D8EC31 /* BatteryThreshold.swift in Sources */,
+				8D69877FA4C0B9334F45A832 /* HistoryInbox.swift in Sources */,
+				E8EE4F25B3C5A62CAC05BBDF /* LivePulse.swift in Sources */,
+				8943086D48B197EB6F97A6A5 /* MetricView.swift in Sources */,
+				6A9B59C4427B1066224A0C73 /* OpticalTrace.swift in Sources */,
+				AB19BD0D4F1208F70991C642 /* OpticalWaveform.swift in Sources */,
+				22A5FD0F355678896E993E6F /* ResetReceipt.swift in Sources */,
+				D2E3D2FFE0494AA965C97E17 /* RingArchive.swift in Sources */,
+				1B7C380CBC309C26F1EFAB06 /* RingHistory.swift in Sources */,
+				E4242F7A65F04D486B7F7B50 /* RingKey.swift in Sources */,
+				8EFCBBE2593B9B33676E0F38 /* RingLink.swift in Sources */,
+				8DD3A09A06642046DE44F786 /* RingMetrics.swift in Sources */,
+				CC0E7E66BFF1DD468F94F966 /* RingScopeApp.swift in Sources */,
+				460E12239EEDF922A8A3A531 /* RingSession.swift in Sources */,
+				8FAAAEB44EE31F99C57FDE42 /* RingWire.swift in Sources */,
+				3605CC63D638536F9F694E3C /* StepEstimate.swift in Sources */,
+				C72961A94D8EA5E2B113474E /* TrendChart.swift in Sources */,
+				9F85F0F24A61973E28684C76 /* Trends.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D5BE348DF9942CDF7A7E45EB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1CFCF672A5052B348FC2F5F5 /* RingScopeLayoutTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		F5376961CBC1F64D16CA090B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AAA61E37961E9C5083E995E6 /* RingScope */;
+			targetProxy = CAD2ACC2573EE1E7DDADDD9B /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		21ACE951556505823E11DD21 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.parasadhikary.RingScope.UITests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = RingScope;
+			};
+			name = Release;
+		};
+		53EE6215CE426772FFD59D0E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = RingScope/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = RingScope;
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "Sync your ring’s heart rate, motion, workouts and sleep signals directly to this iPhone over Bluetooth.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.parasadhikary.RingScope;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		831E3BF293D990828006B6A1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 34;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = U94N5KWZ44;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		9045405607C6629F161D535D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 34;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = U94N5KWZ44;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		933F93BD73865D43607E434F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.parasadhikary.RingScope.UITests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = RingScope;
+			};
+			name = Debug;
+		};
+		FF63C96CC60B2D762079DB32 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = RingScope/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = RingScope;
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "Sync your ring’s heart rate, motion, workouts and sleep signals directly to this iPhone over Bluetooth.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.parasadhikary.RingScope;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2E8933036F0CB350B2E08E48 /* Build configuration list for PBXNativeTarget "RingScopeUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				933F93BD73865D43607E434F /* Debug */,
+				21ACE951556505823E11DD21 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		7D6ED6D75FFA7399FAD1F504 /* Build configuration list for PBXNativeTarget "RingScope" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FF63C96CC60B2D762079DB32 /* Debug */,
+				53EE6215CE426772FFD59D0E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D7DEC6F15F8DDF98C01EAD08 /* Build configuration list for PBXProject "RingScope" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				831E3BF293D990828006B6A1 /* Debug */,
+				9045405607C6629F161D535D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 45AB96410F6911B690232519 /* Project object */;
+}

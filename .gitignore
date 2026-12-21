@@ -1,0 +1,28 @@
+.build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+.DS_Store
+
+# Local sensor history, exports and device diagnostics
+RingHistory/
+RingInbox/
+*.sqlite
+*.sqlite-*
+*.csv
+*.xcappdata/
+*.xcarchive/
+*.ipa
+*.xcresult/
+*.log
+check-status.txt
+background-status.txt
+sync-trace.txt
+
+# Local build credentials and signing material
+.env
+.env.*
+*.p12
+*.p8
+*.mobileprovision
+*.keychain-db
