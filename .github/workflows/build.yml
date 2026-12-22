@@ -1,0 +1,76 @@
+name: Build RingScope IPA
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main ]
+
+jobs:
+  build-ipa:
+    runs-on: macos-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Select latest Xcode
+        run: |
+          sudo xcode-select -s /Applications/Xcode.app/Contents/Developer || true
+          xcodebuild -version
+
+      - name: Generate Xcode project with XcodeGen (if project.yml exists)
+        run: |
+          if [ -f "project.yml" ] && [ ! -d "RingScope.xcodeproj" ]; then
+            brew install xcodegen
+            xcodegen generate
+          fi
+
+      - name: Detect project and scheme
+        id: meta
+        run: |
+          PROJECT_PATH=$(find . -maxdepth 2 -name "*.xcodeproj" | head -n 1)
+          test -n "$PROJECT_PATH"
+          echo "project=$PROJECT_PATH" >> "$GITHUB_OUTPUT"
+
+          SCHEME=$(xcodebuild -list -json -project "$PROJECT_PATH" | python3 -c '
+          import sys, json
+          data = json.load(sys.stdin)
+          proj = data.get("project", {})
+          schemes = proj.get("schemes", [])
+          print(schemes[0] if schemes else "RingScope")
+          ')
+          echo "scheme=$SCHEME" >> "$GITHUB_OUTPUT"
+
+      - name: Build unsigned iOS app
+        run: |
+          xcodebuild \
+            -project "${{ steps.meta.outputs.project }}" \
+            -scheme "${{ steps.meta.outputs.scheme }}" \
+            -configuration Release \
+            -sdk iphoneos \
+            -derivedDataPath "$RUNNER_TEMP/DerivedData" \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
+            PROVISIONING_PROFILE_SPECIFIER="" \
+            build
+
+      - name: Package .ipa
+        run: |
+          PRODUCTS_DIR="$RUNNER_TEMP/DerivedData/Build/Products/Release-iphoneos"
+          APP_PATH="$PRODUCTS_DIR/${{ steps.meta.outputs.scheme }}.app"
+          if [ ! -d "$APP_PATH" ]; then
+            APP_PATH=$(find "$PRODUCTS_DIR" -maxdepth 1 -name "*.app" | head -n 1)
+          fi
+          test -n "$APP_PATH"
+          mkdir -p "$RUNNER_TEMP/ipa_stage/Payload"
+          cp -R "$APP_PATH" "$RUNNER_TEMP/ipa_stage/Payload/"
+          mkdir -p artifacts
+          (cd "$RUNNER_TEMP/ipa_stage" && zip -qry "$GITHUB_WORKSPACE/artifacts/RingScope-unsigned.ipa" Payload)
+
+      - name: Upload IPA artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: RingScope-ipa
+          path: artifacts/RingScope-unsigned.ipa
+          if-no-files-found: error
