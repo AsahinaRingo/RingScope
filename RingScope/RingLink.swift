@@ -39,7 +39,10 @@ final class RingLink: NSObject, ObservableObject, CBCentralManagerDelegate, CBPe
         var name: String {
             // Older rings can advertise a unique serial number in their name.
             let name = ring.name ?? ""
-            return ["Oura Ring 4", "Oura Ring 5", "Oura Ring Gen3"].first { name.hasPrefix($0) } ?? "Oura Ring"
+            if ["Oura Ring 4", "Oura Ring 5", "Oura Ring Gen3"].contains(where: { name.hasPrefix($0) }) || name.hasPrefix("Oura ") {
+    return "Oura Ring 4"
+}
+return "Oura Ring"
         }
         var signal: String { rssi.map { "\($0) dBm" } ?? "Connected to iOS" }
     }
@@ -1192,7 +1195,9 @@ final class RingLink: NSObject, ObservableObject, CBCentralManagerDelegate, CBPe
             if authenticated, !locked {
                 return readModes()
             }
-            if results[.battery] == .locked, results[.heart] == .locked,
+            let batteryLockedOrEmpty = results[.battery] == .locked || results[.battery] == nil
+            let heartLockedOrEmpty = results[.heart] == .locked || results[.heart] == nil
+            if (batteryLockedOrEmpty && heartLockedOrEmpty || !authenticated),
                !authenticated, !hasSavedKey, verificationTarget == nil, fingerprint != nil,
                sessionKey == nil, name == "Oura Ring 4" {
                 phase = .offerSetup
