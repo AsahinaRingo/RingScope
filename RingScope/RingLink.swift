@@ -1188,20 +1188,22 @@ return "Oura Ring"
         queryNext()
     }
 
-    private func queryNext() {
+private func queryNext() {
         guard let p = selected, let tx else { return }
         guard let query = RingQuery.allCases.first(where: { results[$0] == nil }) else {
             current = nil
             if authenticated, !locked {
                 return readModes()
             }
-            let batteryLockedOrEmpty = results[.battery] == .locked || results[.battery] == nil
-            let heartLockedOrEmpty = results[.heart] == .locked || results[.heart] == nil
-            if (batteryLockedOrEmpty && heartLockedOrEmpty || !authenticated),
-               !authenticated, !hasSavedKey, verificationTarget == nil, fingerprint != nil,
+            if !authenticated, verificationTarget == nil, fingerprint != nil,
                sessionKey == nil, name == "Oura Ring 4" {
+                if hasSavedKey {
+                    intent = .afterReset
+                    note("Saved key found. Offering setup to re-register key.")
+                } else {
+                    note("First-time setup available for an unclaimed ring")
+                }
                 phase = .offerSetup
-                note("First-time setup available for an unclaimed ring")
                 deadline?.invalidate()
                 deadline = Timer.scheduledTimer(withTimeInterval: 90, repeats: false) { [weak self] _ in
                     self?.finish()
@@ -1445,14 +1447,14 @@ return "Oura Ring"
               selected?.state == .connected, tx != nil else { return }
         do {
             let key: Data
-            if restoring {
-                guard hasSavedKey, let saved = try RingKey.existing(for: id) else {
+            if hasSavedKey {
+                guard let saved = try RingKey.existing(for: id) else {
                     return finish("No matching saved key. Setup stopped.")
                 }
                 key = saved
-                note("Requesting setup after reset with the saved key.")
+                note("Requesting setup with the saved key.")
             } else {
-                guard !hasSavedKey, name == "Oura Ring 4" else { return }
+                guard name == "Oura Ring 4" else { return }
                 key = try RingKey.createOnce(for: id)
                 hasSavedKey = true
                 note("Key saved on this iPhone. Requesting first-time setup.")
